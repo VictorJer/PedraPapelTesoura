@@ -1,0 +1,15 @@
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\bin\Debug\net10.0\PedraPapelTesoura.exe
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\bin\Debug\net10.0\PedraPapelTesoura.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\bin\Debug\net10.0\PedraPapelTesoura.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\bin\Debug\net10.0\PedraPapelTesoura.dll
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\bin\Debug\net10.0\PedraPapelTesoura.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.sourcelink.json
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.dll
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\refint\PedraPapelTesoura.dll
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\PedraPapelTesoura.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\PedraPapelTesoura\PedraPapelTesoura\obj\Debug\net10.0\ref\PedraPapelTesoura.dll
